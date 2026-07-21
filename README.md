@@ -181,10 +181,7 @@ Core modules (`lexer`, `parser`, `interpreter`) have 100% test coverage.
 - [`IMPLEMENTATION_SPEC.md`](./IMPLEMENTATION_SPEC.md) — build spec for the interpreter
 - [`ROADMAP.md`](./ROADMAP.md) — weekend build plan
 
-## Why This Project
-
-Most student portfolios look identical: a RAG chatbot, a resume screener, a Kaggle notebook. An interpreter is different — it shows you understand how code actually runs under the hood: tokenization, parsing, operator precedence, scoping, and call stacks. CrickScript is small enough to finish in a weekend, memorable enough to talk about in interviews.
 
 ## Status
 
-✅ **Complete** — lexer, parser, interpreter, CLI (`run`, `check`, `eval`, `new`, `repl`), REPL, example programs, and full test suite.
+**Complete** — lexer, parser, interpreter, CLI (`run`, `check`, `eval`, `new`, `repl`), REPL, example programs, and full test suite.
