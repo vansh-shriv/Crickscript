@@ -1,0 +1,21 @@
+INNINGS {
+  RUN target = 180
+  RUN score = 0
+  RUN wickets = 0
+
+  OVER (20) {
+    RUN runsThisOver = BALL * 2
+    score = score + runsThisOver
+    SCOREBOARD("Over " + BALL + " complete. Score: " + score)
+
+    APPEAL (score >= target) {
+      SCOREBOARD("Chased down!")
+      OUT
+    } NOTOUT {
+      APPEAL (wickets >= 10) {
+        SCOREBOARD("All out! Final score: " + score)
+        OUT
+      }
+    }
+  }
+}

@@ -1,0 +1,18 @@
+BAT safeDivide(a, b) {
+  APPEAL (b == 0) {
+    WICKET "Cannot divide by zero"
+  }
+  DECLARE a / b
+}
+
+INNINGS {
+  RUN total = 0
+  OVER (5) {
+    APPEAL (BALL == 3) {
+      WIDE
+    }
+    total = total + BALL
+  }
+  SCOREBOARD("Total (skipped ball 3): " + total)
+  SCOREBOARD(safeDivide(10, 0))
+}

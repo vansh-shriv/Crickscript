@@ -1,0 +1,8 @@
+BAT sample_game() {
+  // TODO: implement sample_game()
+  DECLARE
+}
+
+INNINGS {
+  SCOREBOARD(sample_game())
+}

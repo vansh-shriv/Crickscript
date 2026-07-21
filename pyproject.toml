@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "crickscript"
+version = "0.1.0"
+description = "A cricket-themed toy programming language interpreter"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0", "pytest-cov>=4.0"]
+
+[project.scripts]
+crickscript = "crickscript.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["crickscript*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.coverage.run]
+source = ["crickscript"]
+omit = ["crickscript/cli.py", "crickscript/repl.py"]

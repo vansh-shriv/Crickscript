@@ -1,0 +1,16 @@
+BAT strikeRate(runs, balls) {
+  DECLARE (runs / balls) * 100
+}
+
+BAT factorial(n) {
+  APPEAL (n <= 1) {
+    DECLARE 1
+  }
+  DECLARE n * factorial(n - 1)
+}
+
+INNINGS {
+  RUN sr = strikeRate(45, 30)
+  SCOREBOARD("Strike rate: " + sr)
+  SCOREBOARD("5! = " + factorial(5))
+}
